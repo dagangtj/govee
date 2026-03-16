@@ -1,5 +1,11 @@
 # govee
 
+[![CI](https://github.com/wkusnierczyk/govee/actions/workflows/ci.yml/badge.svg)](https://github.com/wkusnierczyk/govee/actions/workflows/ci.yml)
+[![Release](https://github.com/wkusnierczyk/govee/actions/workflows/release.yml/badge.svg)](https://github.com/wkusnierczyk/govee/actions/workflows/release.yml)
+[![Crates.io](https://img.shields.io/crates/v/govee.svg)](https://crates.io/crates/govee)
+[![Documentation](https://docs.rs/govee/badge.svg)](https://docs.rs/govee)
+[![Downloads](https://img.shields.io/crates/d/govee.svg)](https://crates.io/crates/govee)
+
 A Rust library for controlling Govee smart lighting devices. Provides idiomatic async access to both the Govee cloud API (v1) and the local LAN API over UDP, a unified backend abstraction, device registry with name/alias resolution, and a scene system for multi-device presets.
 
 Designed as a foundation for `govee-cli`, `govee-server`, and `govee-mcp` — it has no opinion about how it is invoked.
